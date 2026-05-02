@@ -1,0 +1,35 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'style1.css' %}">
+
+<div class="container">
+
+    <h2>Employee List</h2>
+
+    <a class="add-btn" href="{% url 'employee_add' %}">+ Add Employee</a>
+
+    <table class="emp-table">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Salary</th>
+            <th>Actions</th>
+        </tr>
+
+        {% for emp in employees %}
+        <tr>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.email }}</td>
+            <td>{{ emp.role }}</td>
+            <td>{{ emp.salary }}</td>
+            <td>
+                <a class="edit-btn" href="{% url 'employee_edit' emp.id %}">Edit</a>
+                <a class="delete-btn" href="{% url 'employee_delete' emp.id %}">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</div>
+
+

@@ -1,0 +1,63 @@
+body {
+    font-family: Arial;
+    background:white;
+}
+
+.container {
+    width: 80%;
+    margin: 40px auto;
+    
+}
+
+h2 {
+    text-align: center;
+    color:black;
+}
+
+
+.add-btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+
+.emp-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+.emp-table th, .emp-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.emp-table th {
+    background:blue;
+    color: white;
+}
+
+
+.edit-btn {
+    padding: 5px 10px;
+    background: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.delete-btn {
+    padding: 5px 10px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+}
+

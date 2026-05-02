@@ -1,0 +1,36 @@
+{% load static %}
+
+<html>
+<head>
+    <title>Employee Form</title>
+<link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Employee Form</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <label>Name</label>
+        {{ form.name }}
+
+        <label>Email</label>
+        {{ form.email }}
+
+        <label>Role</label>
+        {{ form.role }}
+
+        <label>Salary</label>
+        {{ form.salary }}
+
+        <button type="submit">Save</button>
+    </form>
+
+</div>
+
+</body>
+</html>
